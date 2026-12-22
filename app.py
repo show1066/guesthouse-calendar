@@ -9,7 +9,7 @@ calendar.setfirstweekday(calendar.SUNDAY)
 st.set_page_config(page_title="게스트하우스 예약 현황", layout="wide")
 
 st.title("🏡 게스트하우스 실시간 예약 캘린더")
-st.caption("A방, B방의 3개월 예약 현황입니다. (일요일 시작 ~ 토요일 끝)")
+st.caption("A방, B방의 예약 현황입니다.")
 
 SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTRbWgk992yEqVGHMAtCXj7Yh4vOzGJF7szn062YNOGPrO1wwzO66KYjyvEvsQpcXRrocFyw44iIdpS/pub?output=csv"
 
